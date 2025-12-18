@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIP Calclulator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="main">
+        <h1>Mutule Fund SIP Calculator</h1>
+        <div class="container">
+            <div class="containeritem">
+                <h3>Enter Details Here</h3>
+                <label for="monthlyinvesment">Monthly Invesment(₨): </label>
+                <input type="number" id="monthlyinvesment" placeholder=" Enter Monthly Invesment Amount">
+
+                <label for="raterOfReturn">Expeted Annual Return Rate (%): </label>
+                <input type="number" id="raterOfReturn" placeholder="Enter Annual Return Rate">
+
+                <label for="timePeriod">Investment Duration (Years): (%): </label>
+                <input type="number" id="timePeriod" placeholder="Investment Duration in Years">
+
+                <button onclick="calculateSIP()">Calculate</button>
+            </div>
+            <div class="chartcontainer">
+                <canvas id="sipChart" width="250" height="250"></canvas>
+            </div>
+        </div>
+        <div id="result" class="result" style="display: none;"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>

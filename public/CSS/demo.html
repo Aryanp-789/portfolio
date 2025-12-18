@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone - Sign Up</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-image: url('https://assets.nflxext.com/ffe/siteui/vlv3/7d33dc64-e642-47e0-bf15-5cf2c78a58c2/bdd7e962-7377-4a08-b146-991ee1a44c89/IN-en-20240520-popsignuptwoweeks-perspective_alpha_website_medium.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #fff;
+        }
+
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.7);
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .signup-container {
+            background-color: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            width: 350px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        .signup-container h1 {
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 28px;
+        }
+
+        .signup-container input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 4px;
+            background-color: #333;
+            color: #fff;
+            font-size: 16px;
+        }
+
+        .signup-container button {
+            width: 100%;
+            padding: 12px;
+            background-color: #e50914;
+            color: #fff;
+            font-size: 18px;
+            border: none;
+            border-radius: 4px;
+            margin-top: 15px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .signup-container button:hover {
+            background-color: #b00610;
+        }
+
+        .signup-container p {
+            margin-top: 20px;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .signup-container a {
+            color: #e50914;
+            text-decoration: none;
+        }
+
+        .signup-container a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="overlay">
+        <div class="signup-container">
+            <h1>Sign Up</h1>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="password" placeholder="Password" required>
+            <button>Sign Up</button>
+            <p>Already have an account? <a href="#">Sign In</a></p>
+        </div>
+    </div>
+
+</body>
+</html>
