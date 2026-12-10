@@ -71,7 +71,7 @@ const projects = [
     description:
       "A browser-based calculator for estimating investment returns from monthly contributions, an expected return rate, and investment duration.",
     stack: ["HTML", "CSS", "JavaScript"],
-    href: "https://github.com/Aryanp-789/SIP-Calculator",
+    href: "/SIP%20Calculator/index.html",
     linkLabel: "View source code",
   },
 ];
