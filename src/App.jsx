@@ -38,9 +38,7 @@ function App() {
           <h3>And I'm a <span className="text"></span></h3>
 
           <p>
-            I am a passionate Frontend Developer who loves turning ideas into smooth, beautiful, and responsive web
-                experiences.
-                I build modern websites using HTML, CSS, JavaScript, and creative problem-solving.
+            I am a Full Stack Developer focused on building responsive web applications with JavaScript and the MERN stack. I also have an interest in Manual Testing, API Testing, test-case design, and software quality.
           </p>
 
           <div className="home-sci">
@@ -48,7 +46,7 @@ function App() {
               <i className="bx bxl-whatsapp"></i>
             </a>
 
-            <a href="#" style={{ "--i": 8 }}><i className="bx bxl-linkedin"></i></a>
+            <a href="https://www.linkedin.com/" style={{ "--i": 8 }} target="_blank" rel="noopener noreferrer"><i className="bx bxl-linkedin"></i></a>
           </div>
 
           <a href="#" className="btn-box">More About Me</a>
@@ -273,7 +271,7 @@ function App() {
         <div className="contact-text">
           <h2>Contact <span>Me</span></h2>
           <h4>Let's work Together</h4>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <p>Interested in full-stack development opportunities and software testing roles. Feel free to connect with me.</p>
 
           <div className="contact-list">
             <li><i className="fa-solid fa-paper-plane"></i> aryanpatil2004@gmail.com</li>
@@ -281,7 +279,7 @@ function App() {
           </div>
 
           <div className="contact-icons">
-            <a href="#"><i className="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><i className="fa-brands fa-linkedin"></i></a>
           </div>
         </div>
 
