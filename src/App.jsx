@@ -5,7 +5,7 @@ function App() {
     <>
       {/* HEADER */}
       <header className="header">
-        <a href="#" className="logo">Portfolio</a>
+        <a href="#home" className="logo">Portfolio</a>
 
         <nav className="navbar">
           <a href="#home" style={{ "--i": 1 }} className="active">Home</a>
@@ -92,120 +92,30 @@ function App() {
         </div>
       </section>
 
-      {/* SKILLS TITLE */}
-      <h1 className="sub-title" id="sub-title">My <span>Skills</span></h1>
-
-      {/* SKILLS */}
-      <section>
-        <div className="container1" id="skills">
-          <h1 className="heading1">Technical Skills</h1>
-
-          <div className="Technical-bars">
-
-            <div className="bar">
-              <i className="fa-brands fa-html5" style={{ color: "#c95d3e" }}></i>
-              <div className="info">
-                <span>HTML</span>
-              </div>
-              <div className="progress-line html">
-                <span></span>
-              </div>
-            </div>
-
-            <div className="bar">
-              <i className="fa-brands fa-css3-alt" style={{ color: "#147bbc" }}></i>
-              <div className="info">
-                <span>CSS</span>
-              </div>
-              <div className="progress-line css">
-                <span></span>
-              </div>
-            </div>
-
-            <div className="bar">
-              <i className="fa-brands fa-js" style={{ color: "#b0bc1e" }}></i>
-              <div className="info">
-                <span>Javascript</span>
-              </div>
-              <div className="progress-line javascript">
-                <span></span>
-              </div>
-            </div>
-
-            <div className="bar">
-              <i className="fa-brands fa-python" style={{ color: "#c32ec9" }}></i>
-              <div className="info">
-                <span>Python</span>
-              </div>
-              <div className="progress-line python">
-                <span></span>
-              </div>
-            </div>
-
-            <div className="bar">
-              <i className="fa-brands fa-react" style={{ color: "#69bcbc" }}></i>
-              <div className="info">
-                <span>React</span>
-              </div>
-              <div className="progress-line react">
-                <span></span>
-              </div>
-            </div>
-
-          </div>
-          <div className="skill-details">
-            <p><strong>Backend:</strong> Node.js, Express.js, REST APIs</p>
-            <p><strong>Database:</strong> MongoDB, MySQL, SQL</p>
-            <p><strong>Testing:</strong> Manual Testing, Test Case Design, Bug Reporting, API Testing with Postman</p>
-            <p><strong>Tools:</strong> Git, GitHub, Postman, VS Code</p>
-          </div>
-        </div>
-
+      {/* DEVELOPMENT & TESTING SKILLS */}
+      <section id="skills" className="skills-summary">
         <div className="container1">
-          <h1 className="heading1">Professional Skills</h1>
-
-          <div className="radial-bars">
-
-            <div className="radial-bar">
-              <svg viewBox="0 0 200 200">
-                <circle className="progress-bar" cx="100" cy="100" r="80"></circle>
-                <circle className="path path-1" cx="100" cy="100" r="80"></circle>
-              </svg>
-              <div className="percentage">90%</div>
-              <div className="text">Creativity</div>
+          <h1 className="heading1">Development &amp; Testing Skills</h1>
+          <div className="skills-grid">
+            <div className="skills-group">
+              <h2>Frontend Development</h2>
+              <p>HTML, CSS, JavaScript, React.js, Tailwind CSS, Bootstrap</p>
             </div>
-
-            <div className="radial-bar">
-              <svg viewBox="0 0 200 200">
-                <circle className="progress-bar" cx="100" cy="100" r="80"></circle>
-                <circle className="path path-2" cx="100" cy="100" r="80"></circle>
-              </svg>
-              <div className="percentage">65%</div>
-              <div className="text">Communication</div>
+            <div className="skills-group">
+              <h2>Backend &amp; Database</h2>
+              <p>Node.js, Express.js, REST APIs, MongoDB, MySQL, SQL</p>
             </div>
-
-            <div className="radial-bar">
-              <svg viewBox="0 0 200 200">
-                <circle className="progress-bar" cx="100" cy="100" r="80"></circle>
-                <circle className="path path-3" cx="100" cy="100" r="80"></circle>
-              </svg>
-              <div className="percentage">75%</div>
-              <div className="text">Problem Solving</div>
+            <div className="skills-group">
+              <h2>Manual &amp; API Testing</h2>
+              <p>Test scenarios, test cases, functional testing, regression testing, smoke testing, defect reporting, Postman API testing</p>
             </div>
-
-            <div className="radial-bar">
-              <svg viewBox="0 0 200 200">
-                <circle className="progress-bar" cx="100" cy="100" r="80"></circle>
-                <circle className="path path-4" cx="100" cy="100" r="80"></circle>
-              </svg>
-              <div className="percentage">85%</div>
-              <div className="text">Teamwork</div>
+            <div className="skills-group">
+              <h2>Tools &amp; Workflow</h2>
+              <p>Git, GitHub, Postman, VS Code, Vite</p>
             </div>
-
           </div>
         </div>
       </section>
-
 
       {/* PORTFOLIO */}
       <section>
@@ -236,7 +146,7 @@ function App() {
               ].map((item, i) => (
                 <div className="row" key={i}>
                   <a href={item.link} target="_blank" rel="noopener noreferrer">
-                    <img src={`/${item.img}`} alt="" />
+                    <img src={`/${item.img}`} alt={item.title} />
                   </a>
 
                   <div className="layer">
@@ -262,7 +172,7 @@ function App() {
 
           <div className="contact-list">
             <li><i className="fa-solid fa-paper-plane"></i> <a href="mailto:aryanpatil2004@gmail.com">aryanpatil2004@gmail.com</a></li>
-            <li><i className="bx bx-phone"></i> <a href="tel:+919021728292">+91 9021728292</a></li>
+            
           </div>
 
           <div className="contact-icons">
@@ -277,10 +187,10 @@ function App() {
 
       {/* FOOTER */}
       <div className="last-text">
-        <p>Developed with love by Aryan Patil @ 2025</p>
+        <p>Developed by Aryan Patil © 2026</p>
       </div>
 
-      <a href="#" className="top">
+      <a href="#home" className="top">
         <i className="fa-solid fa-angle-up"></i>
       </a>
     </>
