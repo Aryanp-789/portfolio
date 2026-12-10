@@ -1,20 +1,6 @@
-import { useEffect } from "react";
-import Typed from "typed.js";
 import "./style.css";
 
 function App() {
-  useEffect(() => {
-    const typed = new Typed(".text", {
-      strings: ["Full Stack Developer", "Web Developer"],
-      typeSpeed: 100,
-      backSpeed: 100,
-      backDelay: 1000,
-      loop: true,
-    });
-
-    return () => typed.destroy();
-  }, []);
-
   return (
     <>
       {/* HEADER */}
@@ -35,21 +21,21 @@ function App() {
         <div className="home-content">
           <h3>Hello, It's Me</h3>
           <h1>Aryan Patil</h1>
-          <h3>And I'm a <span className="text"></span></h3>
+          <h3>And I'm a <span className="text">Full Stack Developer</span></h3>
 
           <p>
-            I am a Full Stack Developer focused on building responsive web applications with JavaScript and the MERN stack. I also have an interest in Manual Testing, API Testing, test-case design, and software quality.
+            I am a Computer Science graduate focused on building responsive web applications with the MERN stack. I also practice Manual Testing, API Testing, test-case design, and software quality checks.
           </p>
 
           <div className="home-sci">
-            <a href="#" style={{ "--i": 7 }} target="_blank" rel="noopener noreferrer">
-              <i className="bx bxl-whatsapp"></i>
+            <a href="mailto:aryanpatil2004@gmail.com" style={{ "--i": 7 }} aria-label="Email Aryan">
+              <i className="bx bx-envelope"></i>
             </a>
 
-            <a href="https://www.linkedin.com/" style={{ "--i": 8 }} target="_blank" rel="noopener noreferrer"><i className="bx bxl-linkedin"></i></a>
+            <a href="https://github.com/Aryanp-789" style={{ "--i": 8 }} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><i className="bx bxl-github"></i></a>
           </div>
 
-          <a href="#" className="btn-box">More About Me</a>
+          <a href="#about" className="btn-box">More About Me</a>
         </div>
         <span className="home-imgHover"></span>
       </section>
@@ -64,14 +50,9 @@ function App() {
           <h2>About<span> Me</span></h2>
           <h4>Full Stack Developer !</h4>
           <p>
-            I build responsive and user-focused web apps using JavaScript, React, HTML, CSS, and Java.
-                My projects include weather apps, library systems, unit converters, and business websites.
-                I hold industry-recognized certifications from IBM, Microsoft, and Coursera in full-stack and mobile
-                development.
-                A fast learner and problem-solver, I love creating smooth digital experiences and meaningful technology
-                solutions.
+            I build responsive web applications using React, JavaScript, Node.js, Express, and MongoDB. My projects include PublicEye, a civic issue reporting platform, and an AI-assisted test case generator. I also work on manual testing scenarios, bug reporting, API testing with Postman, and SQL validation.
           </p>
-          <a href="#" className="btn-box">More About Me</a>
+          <a href="#about" className="btn-box">More About Me</a>
         </div>
       </section>
 
@@ -87,7 +68,7 @@ function App() {
                 <h2>Frontend </h2>
                 <p>Skilled in building responsive and user-friendly web interfaces using modern frontend technologies. Experienced in creating clean UI designs and interactive components.
                       </p>
-                <a href="#" className="read">Learn More</a>
+                <a href="#skills" className="read">Learn More</a>
               </div>
 
               <div>
@@ -97,14 +78,14 @@ function App() {
 
                       Hands-on experience in backend development with secure authentication, CRUD operations, and database management for real-world applications.
                 </p>
-                <a href="#" className="read">Learn More</a>
+                <a href="#skills" className="read">Learn More</a>
               </div>
 
               <div>
                 <i className="fa-brands fa-apple" style={{ color: "#00eeff" }}></i>
-                <h2>UI/UX & Tools</h2>
-                <p>Focused on creating visually appealing and efficient user experiences using design tools and version control systems.</p>
-                <a href="#" className="read">Learn More</a>
+                <h2>Manual & API Testing</h2>
+                <p>Practice in writing test scenarios and test cases, checking positive and negative flows, reporting defects, and validating REST APIs with Postman.</p>
+                <a href="#skills" className="read">Learn More</a>
               </div>
             </div>
           </div>
@@ -230,21 +211,21 @@ function App() {
               {[
                 {
                   img: "coding.png",
-                  title: "🎬 Netflix Clone",
-                  desc: "A responsive Netflix homepage clone built using HTML, CSS, and JavaScript, featuring a modern UI layout, movie sections, and smooth hover effects inspired by the original platform.",
-                  link: "/CSS/Netflix1.html"
+                  title: "PublicEye — Civic Issue Reporting",
+                  desc: "A MERN-stack application for submitting and tracking civic complaints, with JWT authentication and separate Citizen, Officer, and Admin roles.",
+                  link: "https://github.com/Aryanp-789/Civicreslove"
                 },
                 {
                   img: "coding2.avif",
-                  title: "📈 SIP Calculator",
-                  desc: "A Systematic Investment Plan (SIP) calculator that helps users estimate returns based on monthly investment, interest rate, and time period using JavaScript logic and interactive UI.",
-                  link: "/SIP Calculator/index.html"
+                  title: "AI Test Case Generator",
+                  desc: "An AI-assisted testing project that accepts software requirements and uses a backend API with Gemini integration to generate structured test cases.",
+                  link: "https://github.com/Aryanp-789/ai-test-generator"
                 },
                 {
                   img: "coding3.jpg",
-                  title: "🍦 Ice Cream Parlor Website",
-                  desc: "A visually appealing and responsive ice cream parlor website showcasing flavors, menu items, and brand design with smooth animations and user-friendly layout.",
-                  link: "/Ice-Cream Website/index.html"
+                  title: "SIP Calculator",
+                  desc: "A JavaScript-based calculator that estimates investment returns using monthly contribution, expected rate of return, and investment duration.",
+                  link: "/SIP Calculator/index.html"
                 }
               ].map((item, i) => (
                 <div className="row" key={i}>
@@ -274,12 +255,12 @@ function App() {
           <p>Interested in full-stack development opportunities and software testing roles. Feel free to connect with me.</p>
 
           <div className="contact-list">
-            <li><i className="fa-solid fa-paper-plane"></i> aryanpatil2004@gmail.com</li>
-            <li><i className="bx bx-phone"></i> +91 9021728292</li>
+            <li><i className="fa-solid fa-paper-plane"></i> <a href="mailto:aryanpatil2004@gmail.com">aryanpatil2004@gmail.com</a></li>
+            <li><i className="bx bx-phone"></i> <a href="tel:+919021728292">+91 9021728292</a></li>
           </div>
 
           <div className="contact-icons">
-            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><i className="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/Aryanp-789" target="_blank" rel="noopener noreferrer"><i className="fa-brands fa-github"></i></a>
           </div>
         </div>
 
