@@ -1,39 +1,44 @@
 # Aryan Patil — Full Stack Developer | Manual Testing
 
-Personal developer portfolio built with React and Vite. The portfolio currently presents my background, technical skills, selected web projects, and contact section.
+Personal portfolio website built with React and Vite. It introduces my development background, presents selected projects, lists technical skills, and provides contact options.
 
 ## Profile
 
-I am a Computer Science graduate focused on full-stack web development using JavaScript and the MERN stack. I am also building practical skills in manual software testing, test-case design, defect reporting, API testing with Postman, and SQL.
+I am a Computer Science graduate focused on full-stack web development with JavaScript and the MERN stack. I am also developing practical skills in manual software testing, test-case design, defect reporting, API testing with Postman, and SQL.
 
 ## Tech Stack
 
 - **Frontend:** React, JavaScript, HTML, CSS
 - **Build tool:** Vite
-- **Other tools in the current UI:** Typed.js, Boxicons, Font Awesome
+- **UI libraries:** Boxicons, Font Awesome
 
-## Sections
+## Portfolio Sections
 
-- Home and introduction
+- Introduction and profile
 - About
-- Technical skills
-- Project gallery
+- Development and testing skills
+- Selected projects
 - Contact
 
-## Projects currently displayed
+## Featured Projects
 
-- Netflix Clone
-- SIP Calculator
-- Ice Cream Parlor Website
+### PublicEye — Civic Issue Reporting Platform
 
-These are the projects currently listed in the portfolio interface. For my latest full-stack work, see the separate repositories below.
+A MERN-stack application for citizens to submit and track civic complaints, with role-based access for Citizens, Officers, and Admins.
 
-## Selected development projects
+[Source code](https://github.com/Aryanp-789/Civicreslove)
 
-- [PublicEye — Civic Issue Reporting Platform](https://github.com/Aryanp-789/Civicreslove)
-- [AI Test Case Generator](https://github.com/Aryanp-789/ai-test-generator)
+### AI Test Case Generator
 
-## Run locally
+An AI-assisted project that accepts software requirements and generates structured test cases using a backend API and Gemini integration.
+
+[Source code](https://github.com/Aryanp-789/ai-test-generator)
+
+### SIP Calculator
+
+A JavaScript-based calculator for estimating investment returns from monthly contributions, expected return, and investment duration. A demo is included in the portfolio's `public` assets.
+
+## Run Locally
 
 ```bash
 git clone https://github.com/Aryanp-789/portfolio.git
@@ -49,11 +54,13 @@ npm run build
 npm run preview
 ```
 
-## Before deployment
+## Notes
 
-Check the contact links and form, replace placeholder text, add working LinkedIn and WhatsApp URLs, and verify that the deployed site works on desktop and mobile. Do not publish private contact details unless you intend them to be public.
+- The live deployment URL has not been confirmed in this repository. Add the verified production URL here after checking the hosting dashboard.
+- Check all external profile/contact links before publishing.
+- Do not include API keys, passwords, or other secrets in the repository.
 
 ## Author
 
 **Aryan Patil**  
-[GitHub](https://github.com/Aryanp-789)
+[GitHub Profile](https://github.com/Aryanp-789)
