@@ -859,3 +859,19 @@ section {
         opacity: 1;
     }
 }
+
+/* Additional full-stack and software-testing skills */
+.skill-details {
+    margin-top: 24px;
+    color: #ededed;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.skill-details p {
+    margin: 6px 0;
+}
+
+.skill-details strong {
+    color: #0ef;
+}
