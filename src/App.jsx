@@ -153,6 +153,12 @@ function App() {
             </div>
 
           </div>
+          <div className="skill-details">
+            <p><strong>Backend:</strong> Node.js, Express.js, REST APIs</p>
+            <p><strong>Database:</strong> MongoDB, MySQL, SQL</p>
+            <p><strong>Testing:</strong> Manual Testing, Test Case Design, Bug Reporting, API Testing with Postman</p>
+            <p><strong>Tools:</strong> Git, GitHub, Postman, VS Code</p>
+          </div>
         </div>
 
         <div className="container1">
@@ -265,13 +271,7 @@ function App() {
         </div>
 
         <div className="contact-form">
-          <form>
-            <input type="text" placeholder="Enter Your Name" required />
-            <input type="email" placeholder="Enter Your Email" required />
-            <input type="text" placeholder="Enter Your Subject" />
-            <textarea cols="40" rows="10" placeholder="Enter Your Message" required></textarea>
-            <input type="submit" value="submit" className="send" />
-          </form>
+          <a href="mailto:aryanpatil2004@gmail.com" className="btn-box">Send Me an Email</a>
         </div>
       </section>
 
